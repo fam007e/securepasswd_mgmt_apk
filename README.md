@@ -5,8 +5,9 @@
 <h1 align="center">SecurePasswd MGMT</h1>
 
 <p align="center">
-  <a href="https://codeberg.org/fam007e/securepasswd_mgmt_apk/actions/workflows/android-build.yml"><img src="https://codeberg.org/fam007e/securepasswd_mgmt_apk/actions/workflows/android-build.yml/badge.svg" alt="Build Status"></a>
-  <a href="https://codeberg.org/fam007e/securepasswd_mgmt_apk/actions/workflows/release.yml"><img src="https://codeberg.org/fam007e/securepasswd_mgmt_apk/actions/workflows/release.yml/badge.svg" alt="Release Status"></a>
+  <a href="https://github.com/fam007e/securepasswd_mgmt_apk/actions/workflows/android-build.yml"><img src="https://github.com/fam007e/securepasswd_mgmt_apk/actions/workflows/android-build.yml/badge.svg" alt="GitHub Build Status"></a>
+  <a href="https://github.com/fam007e/securepasswd_mgmt_apk/actions/workflows/release.yml"><img src="https://github.com/fam007e/securepasswd_mgmt_apk/actions/workflows/release.yml/badge.svg" alt="GitHub Release Status"></a>
+  <a href="https://codeberg.org/fam007e/securepasswd_mgmt_apk/actions/workflows/android-build.yml"><img src="https://codeberg.org/fam007e/securepasswd_mgmt_apk/actions/workflows/android-build.yml/badge.svg" alt="Codeberg Build Status"></a>
 </p>
 
 A native port of the `SecurePasswd_MGMT` desktop application to Android using Jetpack Compose, Kotlin, and the C++ Android NDK.
