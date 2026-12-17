@@ -41,6 +41,8 @@ fun SyncScreen(
     var syncSuccessSummary by remember { mutableStateOf<String?>(null) }
 
     fun startSyncWithPayload(qrContent: String) {
+        if (isSyncing) return
+
         if (SyncQrPayload.isLegacyPayload(qrContent)) {
             showScanner = false
             statusMessage = "Legacy sync protocol detected. Please update your desktop app to use secure 2-way sync."

@@ -1,5 +1,17 @@
-# Keep the PasswordEntry class and all its members because they are used by JNI
+# Keep classes and members instantiated or accessed via JNI
 -keep class com.securepasswd.mgmt.PasswordEntry {
+    <init>(...);
+    *;
+}
+-keep class com.securepasswd.mgmt.SyncTombstone {
+    <init>(...);
+    *;
+}
+-keep class com.securepasswd.mgmt.SyncSnapshot {
+    <init>(...);
+    *;
+}
+-keep class com.securepasswd.mgmt.GpgKey {
     <init>(...);
     *;
 }

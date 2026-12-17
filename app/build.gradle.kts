@@ -17,8 +17,8 @@ extensions.configure<ApplicationExtension>("android") {
         applicationId = "com.securepasswd.mgmt"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2026111201 // Base version code for ABI splitting logic
-        versionName = "2026.11.12"
+        versionCode = 2026121801 // Base version code for ABI splitting logic
+        versionName = "2026.12.18"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

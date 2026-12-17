@@ -1,0 +1,4 @@
+Fix R8/ProGuard stripping of JNI sync classes (SyncTombstone, SyncSnapshot,
+GpgKey) that caused a native crash in release builds during 2-way vault sync.
+Debounce QR scanner callbacks on the main executor and guard SyncScreen
+against duplicate parallel sync connections. Release packaging for v2026.12.18.
