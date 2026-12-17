@@ -31,6 +31,7 @@ import com.google.zxing.*
 import com.google.zxing.common.HybridBinarizer
 import java.util.*
 import java.util.concurrent.Executors
+import java.util.concurrent.atomic.AtomicBoolean
 
 @Composable
 fun QRScannerView(
@@ -95,7 +96,13 @@ fun QRScannerView(
                             .build()
 
                         val executor = Executors.newSingleThreadExecutor()
+                        val mainExecutor = ContextCompat.getMainExecutor(ctx)
+                        val scanned = AtomicBoolean(false)
                         analysisUseCase.setAnalyzer(executor) { imageProxy: ImageProxy ->
+                            if (scanned.get()) {
+                                imageProxy.close()
+                                return@setAnalyzer
+                            }
                             try {
                                 val buffer = imageProxy.planes[0].buffer
                                 val data = ByteArray(buffer.remaining())
@@ -115,8 +122,13 @@ fun QRScannerView(
 
                                 try {
                                     val result = reader.decode(bitmap)
-                                    onQrCodeScanned(result.text)
-                                    cameraProvider.unbindAll()
+                                    if (scanned.compareAndSet(false, true)) {
+                                        val text = result.text
+                                        mainExecutor.execute {
+                                            cameraProvider.unbindAll()
+                                            onQrCodeScanned(text)
+                                        }
+                                    }
                                 } catch (e: NotFoundException) {
                                     // No QR code in this frame
                                 } catch (e: Exception) {
