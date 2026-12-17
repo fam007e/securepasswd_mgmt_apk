@@ -15,9 +15,11 @@ Binaries:
   https://github.com/fam007e/securepasswd_mgmt_apk/releases/download/v%v/securepasswd-universal.apk
 
 Builds:
-  - versionName: 2026.11.12
-    versionCode: 2026111201
-    commit: 006c138685cadc690fc5dc01de567e5c3c577055
+  - versionName: 2026.12.18
+    versionCode: 2026121801
+    # TODO: replace with the real commit hash after tagging v2026.12.18
+    # (git rev-list -n1 v2026.12.18)
+    commit: v2026.12.18
     subdir: app
     gradle:
       - yes
@@ -32,5 +34,5 @@ AllowedAPKSigningKeys:
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 2026.11.12
-CurrentVersionCode: 2026111201
+CurrentVersion: 2026.12.18
+CurrentVersionCode: 2026121801
