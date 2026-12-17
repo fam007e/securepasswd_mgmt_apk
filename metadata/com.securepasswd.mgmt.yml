@@ -17,9 +17,7 @@ Binaries:
 Builds:
   - versionName: 2026.12.18
     versionCode: 2026121801
-    # TODO: replace with the real commit hash after tagging v2026.12.18
-    # (git rev-list -n1 v2026.12.18)
-    commit: v2026.12.18
+    commit: 1187cc42db16b1d17f1383b63d476a9a8c24f919
     subdir: app
     gradle:
       - yes
