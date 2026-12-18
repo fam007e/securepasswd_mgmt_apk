@@ -72,3 +72,4 @@ qr_test.py
 
 # Mimosa security-hook session state (plugin working files)
 .mimosa/
+**/.mimosa/
